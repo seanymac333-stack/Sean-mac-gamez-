@@ -1,6 +1,3 @@
-# Sean-mac-gamez-
-Old school phone games by sean mac
-index.html
 <!DOCTYPE html>
 <html lang="en">
 <head>
